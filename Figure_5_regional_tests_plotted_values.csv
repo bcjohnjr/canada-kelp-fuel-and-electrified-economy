@@ -1,0 +1,22 @@
+figure,panel,panel_title,kind,series,point_index,x,y,baseline_x,baseline_y,width,height,x_tick_label,x_axis,y_axis
+Figure_5_regional_tests,a,,bar,No SMR,0,-0.26,0.20907359689989846,-0.39,0.0,0.26,0.20907359689989846,"Gulf of
+St Lawrence",,"Extra cost, CAD bn yr⁻¹"
+Figure_5_regional_tests,a,,bar,No SMR,1,0.74,0.4127016398492742,0.61,0.0,0.26,0.4127016398492742,Labrador,,"Extra cost, CAD bn yr⁻¹"
+Figure_5_regional_tests,a,,bar,No SMR,2,1.7399999999999998,0.7066212247671757,1.6099999999999999,0.0,0.26,0.7066212247671757,"Hudson Bay
+(Churchill/Moosonee)",,"Extra cost, CAD bn yr⁻¹"
+Figure_5_regional_tests,a,,bar,SMR option (current law),0,0.0,0.20907359689989846,-0.13,0.0,0.26,0.20907359689989846,"Gulf of
+St Lawrence",,"Extra cost, CAD bn yr⁻¹"
+Figure_5_regional_tests,a,,bar,SMR option (current law),1,1.0,0.4127016398492742,0.87,0.0,0.26,0.4127016398492742,Labrador,,"Extra cost, CAD bn yr⁻¹"
+Figure_5_regional_tests,a,,bar,SMR option (current law),2,2.0,0.7066212247672041,1.87,0.0,0.26,0.7066212247672041,"Hudson Bay
+(Churchill/Moosonee)",,"Extra cost, CAD bn yr⁻¹"
+Figure_5_regional_tests,a,,bar,"CAD 3.5 bn + ITC, Hudson Bay module allowed",0,0.26,0.20102234854378764,0.13,0.0,0.26,0.20102234854378764,"Gulf of
+St Lawrence",,"Extra cost, CAD bn yr⁻¹"
+Figure_5_regional_tests,a,,bar,"CAD 3.5 bn + ITC, Hudson Bay module allowed",1,1.2599999999999998,0.40669004107668627,1.13,0.0,0.26,0.40669004107668627,Labrador,,"Extra cost, CAD bn yr⁻¹"
+Figure_5_regional_tests,a,,bar,"CAD 3.5 bn + ITC, Hudson Bay module allowed",2,2.26,0.7039374753151435,2.13,0.0,0.26,0.7039374753151435,"Hudson Bay
+(Churchill/Moosonee)",,"Extra cost, CAD bn yr⁻¹"
+Figure_5_regional_tests,b,,bar,Modelled kelp biomass cost,0,-0.17999999999999997,499.5,-0.35,0.0,0.34,499.5,Atlantic (NS),,CAD per dry tonne
+Figure_5_regional_tests,b,,bar,Modelled kelp biomass cost,1,0.8200000000000001,499.5,0.65,0.0,0.34,499.5,Atlantic (NB),,CAD per dry tonne
+Figure_5_regional_tests,b,,bar,Modelled kelp biomass cost,2,1.82,2200.2,1.6500000000000001,0.0,0.34,2200.2,Hudson Bay (MB),,CAD per dry tonne
+Figure_5_regional_tests,b,,bar,Break-even biomass cost with SMR heat,0,0.18,309.90587363199984,0.009999999999999981,0.0,0.34,309.90587363199984,Atlantic (NS),,CAD per dry tonne
+Figure_5_regional_tests,b,,bar,Break-even biomass cost with SMR heat,1,1.18,314.60468102023515,1.01,0.0,0.34,314.60468102023515,Atlantic (NB),,CAD per dry tonne
+Figure_5_regional_tests,b,,bar,Break-even biomass cost with SMR heat,2,2.18,342.82896478494104,2.0100000000000002,0.0,0.34,342.82896478494104,Hudson Bay (MB),,CAD per dry tonne

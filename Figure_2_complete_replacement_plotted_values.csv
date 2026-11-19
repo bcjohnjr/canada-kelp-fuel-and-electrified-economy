@@ -1,0 +1,44 @@
+figure,panel,panel_title,kind,series,point_index,x,y,baseline_x,baseline_y,width,height,x_tick_label,x_axis,y_axis
+Figure_2_complete_replacement,a,,bar,Battery and catenary electric,0,208.08333333333337,0.34,0.0,-0.34,416.16666666666674,0.68,,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,Battery and catenary electric,1,9.596388888888889,1.3399999999999999,0.0,0.6599999999999999,19.192777777777778,0.68,,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,Battery and catenary electric,2,56.56010292430556,2.34,0.0,1.66,113.12020584861112,0.68,,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,Battery and catenary electric,3,4.717777777777779,3.3400000000000003,0.0,2.66,9.435555555555558,0.68,,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,Battery and catenary electric,4,9.851041666666667,4.34,0.0,3.66,19.702083333333334,0.68,,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,Battery and catenary electric,5,0.0,5.34,0.0,4.66,0.0,0.68,0,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,Battery and catenary electric,6,0.0,6.34,0.0,5.66,0.0,0.68,0,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,Drop-in diesel,0,416.16666666666674,0.34,416.16666666666674,-0.34,0.0,0.68,,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,Drop-in diesel,1,19.192777777777778,1.3399999999999999,19.192777777777778,0.6599999999999999,0.0,0.68,,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,Drop-in diesel,2,137.824428321131,2.34,113.12020584861112,1.66,49.40844494503972,0.68,,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,Drop-in diesel,3,16.512222222222213,3.3400000000000003,9.435555555555558,2.66,14.153333333333308,0.68,,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,Drop-in diesel,4,47.37881944444443,4.34,19.702083333333334,3.66,55.353472222222194,0.68,,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,Drop-in diesel,5,0.0,5.34,0.0,4.66,0.0,0.68,0,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,Drop-in diesel,6,0.0,6.34,0.0,5.66,0.0,0.68,0,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,"Ethanol (ED95, E85)",0,416.16666666666674,0.34,416.16666666666674,-0.34,0.0,0.68,,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,"Ethanol (ED95, E85)",1,19.192777777777778,1.3399999999999999,19.192777777777778,0.6599999999999999,0.0,0.68,,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,"Ethanol (ED95, E85)",2,168.24293650793652,2.34,162.5286507936508,1.66,11.428571428571445,0.68,,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,"Ethanol (ED95, E85)",3,23.588888888888892,3.3400000000000003,23.588888888888892,2.66,0.0,0.68,,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,"Ethanol (ED95, E85)",4,75.05555555555556,4.34,75.05555555555556,3.66,0.0,0.68,,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,"Ethanol (ED95, E85)",5,0.0,5.34,0.0,4.66,0.0,0.68,0,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,"Ethanol (ED95, E85)",6,0.0,6.34,0.0,5.66,0.0,0.68,0,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,Jet fuel,0,416.16666666666674,0.34,416.16666666666674,-0.34,0.0,0.68,,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,Jet fuel,1,19.192777777777778,1.3399999999999999,19.192777777777778,0.6599999999999999,0.0,0.68,,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,Jet fuel,2,173.9572222222222,2.34,173.9572222222222,1.66,0.0,0.68,,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,Jet fuel,3,23.588888888888892,3.3400000000000003,23.588888888888892,2.66,0.0,0.68,,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,Jet fuel,4,75.05555555555556,4.34,75.05555555555556,3.66,0.0,0.68,,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,Jet fuel,5,44.3388888888889,5.34,0.0,4.66,88.6777777777778,0.68,,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,Jet fuel,6,0.0,6.34,0.0,5.66,0.0,0.68,0,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,Methanol,0,416.16666666666674,0.34,416.16666666666674,-0.34,0.0,0.68,,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,Methanol,1,19.192777777777778,1.3399999999999999,19.192777777777778,0.6599999999999999,0.0,0.68,,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,Methanol,2,173.9572222222222,2.34,173.9572222222222,1.66,0.0,0.68,,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,Methanol,3,23.588888888888892,3.3400000000000003,23.588888888888892,2.66,0.0,0.68,,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,Methanol,4,75.05555555555556,4.34,75.05555555555556,3.66,0.0,0.68,,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,Methanol,5,88.67777777777778,5.34,88.67777777777778,4.66,0.0,0.68,,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,a,,bar,Methanol,6,7.960555555555544,6.34,0.0,5.66,15.921111111111088,0.68,,"Fossil energy replaced, TWh yr⁻¹ (total 814)",
+Figure_2_complete_replacement,b,,bar,_container0,0,0.0,49.19155400971667,-0.275,0.0,0.55,49.19155400971667,,,"Liquid and gaseous fuels, TWh yr⁻¹"
+Figure_2_complete_replacement,b,,bar,_container1,0,0.0,134.19155400971667,-0.275,49.19155400971667,0.55,85.0,,,"Liquid and gaseous fuels, TWh yr⁻¹"
+Figure_2_complete_replacement,b,,bar,_container2,0,0.0,185.72273067536835,-0.275,134.19155400971667,0.55,51.531176665651685,,,"Liquid and gaseous fuels, TWh yr⁻¹"
+Figure_2_complete_replacement,b,,bar,_container3,0,0.0,228.73225570407348,-0.275,185.72273067536835,0.55,43.00952502870513,,,"Liquid and gaseous fuels, TWh yr⁻¹"
+Figure_2_complete_replacement,b,,bar,_container4,0,0.0,240.73225570407348,-0.275,228.73225570407348,0.55,12.0,,,"Liquid and gaseous fuels, TWh yr⁻¹"
+Figure_2_complete_replacement,b,,bar,_container5,0,0.0,243.47469494503972,-0.275,240.73225570407348,0.55,2.7424392409662346,,,"Liquid and gaseous fuels, TWh yr⁻¹"
+Figure_2_complete_replacement,c,,bar,_container0,0,0.0,288.2388120344865,-0.275,0.0,0.55,288.2388120344865,,,"New electricity, TWh yr⁻¹"
+Figure_2_complete_replacement,c,,bar,_container1,0,0.0,336.11163971510456,-0.275,288.2388120344865,0.55,47.87282768061806,,,"New electricity, TWh yr⁻¹"

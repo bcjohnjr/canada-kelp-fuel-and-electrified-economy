@@ -1,0 +1,46 @@
+figure,panel,panel_title,kind,series,point_index,x,y,baseline_x,baseline_y,width,height,x_tick_label,x_axis,y_axis
+Figure_7_winter_adequacy,a,,line,_child1,0,3.0,1.7121068213782547,,,,,,"Duration of cold low-wind period, days","Unserved energy before backup, TWh"
+Figure_7_winter_adequacy,a,,line,_child1,1,7.0,3.9949159165492607,,,,,,"Duration of cold low-wind period, days","Unserved energy before backup, TWh"
+Figure_7_winter_adequacy,a,,line,_child1,2,14.0,7.989831833098521,,,,,14,"Duration of cold low-wind period, days","Unserved energy before backup, TWh"
+Figure_7_winter_adequacy,a,,line,_child2,0,3.0,1.407067081612859,,,,,,"Duration of cold low-wind period, days","Unserved energy before backup, TWh"
+Figure_7_winter_adequacy,a,,line,_child2,1,7.0,3.2831565237633376,,,,,,"Duration of cold low-wind period, days","Unserved energy before backup, TWh"
+Figure_7_winter_adequacy,a,,line,_child2,2,14.0,6.566313047526675,,,,,14,"Duration of cold low-wind period, days","Unserved energy before backup, TWh"
+Figure_7_winter_adequacy,a,,line,_child3,0,3.0,1.1020273418474635,,,,,,"Duration of cold low-wind period, days","Unserved energy before backup, TWh"
+Figure_7_winter_adequacy,a,,line,_child3,1,7.0,2.571397130977415,,,,,,"Duration of cold low-wind period, days","Unserved energy before backup, TWh"
+Figure_7_winter_adequacy,a,,line,_child3,2,14.0,5.14279426195483,,,,,14,"Duration of cold low-wind period, days","Unserved energy before backup, TWh"
+Figure_7_winter_adequacy,a,,line,_child4,0,3.0,1.4037620806456257,,,,,,"Duration of cold low-wind period, days","Unserved energy before backup, TWh"
+Figure_7_winter_adequacy,a,,line,_child4,1,7.0,3.275444854839793,,,,,,"Duration of cold low-wind period, days","Unserved energy before backup, TWh"
+Figure_7_winter_adequacy,a,,line,_child4,2,14.0,6.550889709679586,,,,,14,"Duration of cold low-wind period, days","Unserved energy before backup, TWh"
+Figure_7_winter_adequacy,a,,line,_child5,0,3.0,1.0987223408802302,,,,,,"Duration of cold low-wind period, days","Unserved energy before backup, TWh"
+Figure_7_winter_adequacy,a,,line,_child5,1,7.0,2.5636854620538703,,,,,,"Duration of cold low-wind period, days","Unserved energy before backup, TWh"
+Figure_7_winter_adequacy,a,,line,_child5,2,14.0,5.1273709241077405,,,,,14,"Duration of cold low-wind period, days","Unserved energy before backup, TWh"
+Figure_7_winter_adequacy,a,,line,_child6,0,3.0,0.7936826011148346,,,,,,"Duration of cold low-wind period, days","Unserved energy before backup, TWh"
+Figure_7_winter_adequacy,a,,line,_child6,1,7.0,1.8519260692679473,,,,,,"Duration of cold low-wind period, days","Unserved energy before backup, TWh"
+Figure_7_winter_adequacy,a,,line,_child6,2,14.0,3.7038521385358947,,,,,14,"Duration of cold low-wind period, days","Unserved energy before backup, TWh"
+Figure_7_winter_adequacy,a,,line,_child7,0,3.0,0.9412449695466826,,,,,,"Duration of cold low-wind period, days","Unserved energy before backup, TWh"
+Figure_7_winter_adequacy,a,,line,_child7,1,7.0,2.1962382622755925,,,,,,"Duration of cold low-wind period, days","Unserved energy before backup, TWh"
+Figure_7_winter_adequacy,a,,line,_child7,2,14.0,4.392476524551185,,,,,14,"Duration of cold low-wind period, days","Unserved energy before backup, TWh"
+Figure_7_winter_adequacy,a,,line,_child8,0,3.0,0.636205229781287,,,,,,"Duration of cold low-wind period, days","Unserved energy before backup, TWh"
+Figure_7_winter_adequacy,a,,line,_child8,1,7.0,1.4844788694896698,,,,,,"Duration of cold low-wind period, days","Unserved energy before backup, TWh"
+Figure_7_winter_adequacy,a,,line,_child8,2,14.0,2.9689577389793396,,,,,14,"Duration of cold low-wind period, days","Unserved energy before backup, TWh"
+Figure_7_winter_adequacy,a,,line,_child9,0,3.0,0.33116549001589146,,,,,,"Duration of cold low-wind period, days","Unserved energy before backup, TWh"
+Figure_7_winter_adequacy,a,,line,_child9,1,7.0,0.7727194767037467,,,,,,"Duration of cold low-wind period, days","Unserved energy before backup, TWh"
+Figure_7_winter_adequacy,a,,line,_child9,2,14.0,1.5454389534074935,,,,,14,"Duration of cold low-wind period, days","Unserved energy before backup, TWh"
+Figure_7_winter_adequacy,b,,bar,Backup turbines and methane storage,0,0.0,2.780794002138622,-0.275,0.0,0.55,2.780794002138622,"7 days
+CF 0.10
+hydro 10%",,"Added system cost, CAD bn yr⁻¹"
+Figure_7_winter_adequacy,b,,bar,Backup turbines and methane storage,1,1.0,2.77285350626063,0.725,0.0,0.55,2.77285350626063,"14 days
+CF 0.10
+hydro 10%",,"Added system cost, CAD bn yr⁻¹"
+Figure_7_winter_adequacy,b,,bar,Backup turbines and methane storage,2,2.0,3.6552892771045338,1.725,0.0,0.55,3.6552892771045338,"14 days
+CF 0.05
+no hydro",,"Added system cost, CAD bn yr⁻¹"
+Figure_7_winter_adequacy,b,,bar,Re-optimized methane production and system,0,0.0,3.2289682983502956,-0.275,2.780794002138622,0.55,0.4481742962116737,"7 days
+CF 0.10
+hydro 10%",,"Added system cost, CAD bn yr⁻¹"
+Figure_7_winter_adequacy,b,,bar,Re-optimized methane production and system,1,1.0,3.958767074456759,0.725,2.77285350626063,0.55,1.185913568196129,"14 days
+CF 0.10
+hydro 10%",,"Added system cost, CAD bn yr⁻¹"
+Figure_7_winter_adequacy,b,,bar,Re-optimized methane production and system,2,2.0,5.649845912665171,1.725,3.6552892771045338,0.55,1.9945566355606372,"14 days
+CF 0.05
+no hydro",,"Added system cost, CAD bn yr⁻¹"
