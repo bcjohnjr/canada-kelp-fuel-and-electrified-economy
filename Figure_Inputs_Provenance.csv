@@ -1,0 +1,9 @@
+Main figure,Subject,Model output(s) read,Plotting code,Source-data files,Notes
+1,"System map: kelp farms, SMR site NPV, catenary",coproduction.json; smr_site_sensitivity.csv,figures_integrated.py (fig1; needs Basemap),Figure_1_system_map_plotted_values.csv; Figure_1_map_site_coordinates.csv; Figure_1_map_route_coordinates.csv; Figure_1_map_kelp_zones.csv,coastlines and borders from Basemap
+2,"End-use carriers, fuels, generation",central_smr.json; central_no_smr.json,figures_integrated.py (fig2),Figure_2_complete_replacement_plotted_values.csv,values exported from the rendered chart
+3,"Kelp siting map, farm area and biomass cost by region",_layers.pkl (spatial.py); results.json; siting.json; lakes.json; highway1.json,"figure_kelp_map.py (needs shapely, pyshp, pyproj, Natural Earth)",Figure_3_kelp_siting_map_farm_cells.csv; Figure_3_kelp_siting_map_regions.csv,"farm cells placed nearest to land within each zone and band; areas are model results, locations illustrative"
+4,Regional heat pools and site output,central_no_smr.json; smr_scenarios.json; smr_canada_summary.json,figures_integrated.py (fig3),Figure_4_heat_cascade_plotted_values.csv,values exported from the rendered chart
+5,Capital sweep and transition NPV,smr_scenarios.json; smr_site_sensitivity.csv,figures_integrated.py (fig4),Figure_5_smr_economics_plotted_values.csv,values exported from the rendered chart
+6,Forced regional kelp and biomass break-even,smr_scenarios.json; smr_canada_summary.json,figures_integrated.py (fig5),Figure_6_regional_tests_plotted_values.csv,values exported from the rendered chart
+7,Marine co-production,coproduction.json,figures_integrated.py (fig6),Figure_7_marine_coproduction_plotted_values.csv,values exported from the rendered chart
+8,Winter adequacy and methane reserve,adequacy_stress.json; smr_scenarios.json,figures_integrated.py (fig7),Figure_8_winter_adequacy_plotted_values.csv,values exported from the rendered chart

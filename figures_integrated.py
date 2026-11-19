@@ -1,4 +1,8 @@
-"""Main Figures 1-7 of the integrated article (Energy Conversion and Management) from the model outputs."""
+"""Main Figures 1, 2 and 4-8 of the integrated article (Energy Conversion and Management) from the model outputs.
+
+Figure 3 (the kelp-siting map) is drawn by figure_kelp_map.py, which needs the marine GIS layers.
+Figure 1 needs Basemap (pip install basemap); Figures 2 and 4-8 need only numpy and matplotlib.
+"""
 import csv
 import json
 from collections import defaultdict
@@ -194,7 +198,7 @@ def fig2():
     save(fig, "Figure_2_complete_replacement")
 
 
-# ---------------------------------------------------------------- Figure 3: heat cascade by pool
+# ---------------------------------------------------------------- Figure 4: heat cascade by pool
 POOL_LAB = {"pac": "Pacific", "atl": "Atlantic", "inl": "Inland", "hb": "Hudson Bay"}
 SRCS = [("smr_steam", "SMR extraction steam", C[7]), ("heat_pump", "Heat pumps", C[0]),
         ("wind_thermal_storage", "Wind-charged thermal storage", C[2]), ("electric_boiler", "Electric boilers", C[3]),
@@ -243,7 +247,7 @@ def fig3():
     ax.set_title("Heat cascade at each Highway 1 site")
     ax.legend(fontsize=5.6, loc="upper center", bbox_to_anchor=(0.5, -0.12), ncol=1)
     fig.tight_layout(w_pad=1.5)
-    save(fig, "Figure_3_heat_cascade")
+    save(fig, "Figure_4_heat_cascade")
 
 
 def fig4():
@@ -282,7 +286,7 @@ def fig4():
     ax.legend(fontsize=5.6, loc="upper center", bbox_to_anchor=(0.5, -0.12), ncol=2)
     ax.text(0.99, 0.02, "* test sites, one module", transform=ax.transAxes, ha="right", fontsize=5.8, color=INK2)
     fig.tight_layout(w_pad=1.5)
-    save(fig, "Figure_4_smr_economics")
+    save(fig, "Figure_5_smr_economics")
 
 
 def fig5():
@@ -311,7 +315,7 @@ def fig5():
     ax.set_xticks(xx, [names[k["site"]] for k in rows]); ax.set_ylabel("CAD per dry tonne")
     ax.set_title("Per tonne at the 2041 system fuel value"); ax.legend(fontsize=6)
     fig.tight_layout(w_pad=1.5)
-    save(fig, "Figure_5_regional_tests")
+    save(fig, "Figure_6_regional_tests")
 
 
 def fig7():
@@ -341,7 +345,7 @@ def fig7():
     ax.set_ylabel("Added system cost, CAD bn yr⁻¹"); ax.set_title("Winter reserve inside the optimization")
     ax.legend(fontsize=5.6, loc="upper left")
     fig.tight_layout(w_pad=1.5)
-    save(fig, "Figure_7_winter_adequacy")
+    save(fig, "Figure_8_winter_adequacy")
 
 
 def fig6():
@@ -377,9 +381,14 @@ def fig6():
     ax.set_xticks(np.arange(4), labs, fontsize=5.6); ax.set_ylabel("Net, CAD M yr⁻¹ per 50 kt block")
     ax.set_title("Salmon with 1,544 utility robots"); ax.legend(fontsize=5.8, loc="upper right")
     fig.tight_layout(w_pad=1.0)
-    save(fig, "Figure_6_marine_coproduction")
+    save(fig, "Figure_7_marine_coproduction")
 
 
 if __name__ == "__main__":
-    fig1(); fig2(); fig3(); fig4(); fig5(); fig6(); fig7()
+    # Function names follow the earlier numbering; saved file names follow the article (map = Figure 3).
+    try:
+        fig1()
+    except ImportError as e:
+        print("Figure 1 skipped (needs Basemap):", e)
+    fig2(); fig3(); fig4(); fig5(); fig6(); fig7()
     print("figures written to", FIG)

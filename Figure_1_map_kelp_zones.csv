@@ -1,0 +1,4 @@
+region,latitude_degrees_north,longitude_degrees_east,modeled_area_km2,marker_basis
+pac,52.3,-131.0,7046.450000000001,optimized area
+atl,44.2,-62.0,18169.4,optimized area
+hb,58.2,-91.5,2000,fixed tested area

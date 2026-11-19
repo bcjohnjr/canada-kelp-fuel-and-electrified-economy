@@ -16,18 +16,18 @@ No fossil energy is used. New BWRX-300-class SMR capacity is available in an Atl
 2. `export_dropin <= actual_biogenic_dropin - no_export_biogenic_dropin`: the no-export domestic biogenic quantity is reserved before incremental fuel can be exported.
 3. `domestic_eFT <= no_export_eFT`: extra electricity-derived Fischer-Tropsch production cannot replace domestically needed biogenic liquids while releasing them for export.
 
-Figure 7 depicts a distinct, unrestricted synthetic-plus-biogenic drop-in export optimization and must not be confused with the additionality-constrained biogenic export experiment (Figure S6 and the export-additionality table (`outputs/kelp_productivity_export_sensitivity.csv`)). The export experiment reserves biogenic production used in the matched no-export optimum and caps domestic electricity-derived FT output at that reference level. The domestic benchmark and Monte Carlo analyses are separately calculated.
+In this section figure numbers refer to the earlier version of the model paper (legacy files `Fig7_exports.*` and `FigS6_yield_export.*`), not to the Energy Conversion and Management article. Figure 7 there depicts a distinct, unrestricted synthetic-plus-biogenic drop-in export optimization and must not be confused with the additionality-constrained biogenic export experiment (Figure S6 and the export-additionality table (`outputs/kelp_productivity_export_sensitivity.csv`)). The export experiment reserves biogenic production used in the matched no-export optimum and caps domestic electricity-derived FT output at that reference level. The domestic benchmark and Monte Carlo analyses are separately calculated.
 
 Scenario constraints are annual aggregate mass/energy allocations, not legal chain-of-custody or chemical certification. Selling prices (CAD 330, 400, 500/MWh) are hypothetical, and yields 12–20 dry t per gross farm hectare annually are not established commercial productivity in British Columbia. This study is not an hourly winter adequacy model. Concentrated solar power is outside the Canadian model boundary by choice, not universally ruled out physically.
 
-The related Spanish model preprint is identified by DOI `10.2139/ssrn.7648876`. Related UK and Costa Rican case studies are disclosed in the manuscript and cover letter; Costa Rica is in preparation for Revista Ingeniería and the UK manuscript was submitted to Energy & Environmental Science (Royal Society of Chemistry) and is awaiting a decision.
+The national model framework was first applied in a Spanish case study (SSRN preprint, DOI `10.2139/ssrn.7648876`).
 
 ## Reproduce
 
 ```bash
 python -m pip install -r requirements-lock.txt   # tested with Python 3.13
 python fetch_data.py                             # Natural Earth 1:10m layers and the Global Shipping Lanes dataset
-./run_all.sh                                     # about five minutes
+bash run_all.sh                                  # about 3.5 minutes; see README.md for the flat repository layout
 ```
 
 Without the downloaded layers, `run_all.sh` reproduces the numerical optimization, Grid Harvester screening calculations, employment/fiscal accounts and Source Data tables from the committed inputs. Marine GIS/map regeneration requires the public Natural Earth layers (`python fetch_data.py`); without them the committed marine-space output and figure files remain the submission record.
@@ -56,7 +56,7 @@ Without the downloaded layers, `run_all.sh` reproduces the numerical optimizatio
 | `source_data.py` | One Source Data workbook per figure (`outputs/source_data/`) |
 | `data/shiplanes/` | Global Shipping Lanes v1 (Benden 2022, CC BY 4.0), clipped to the study areas |
 | `illustrations/` | Grid Harvester illustrations (main Figure 3 and full-resolution Figure S1); Landsat 8 images of Lake St. Clair and western Lake Erie (NASA Earth Observatory; Figure 8) |
-| `archived_outputs_not_used_in_article/` | Two historical Monte Carlo full-variant files without recovered generating configuration, retained for provenance, not used for manuscript claims. See its README.
+| `monte_carlo_full.csv`, `monte_carlo_summary_full.json` | Two historical Monte Carlo full-variant files without recovered generating configuration, retained for provenance, not used for manuscript claims |
 | `outputs/` | Machine-readable results (`results.json`, `transition.json`, `highway1.json`, `siting.json`, `yield_taxonomy.json`, `lakes.json`, `self_reliance.json`, `national_emissions*.json`, `carbon_reduction.json`, `diagnostics.json`, `exports.json`, `export_ceiling.json`, `levers.json`, `robustness.csv`, `monte_carlo*.csv`, ...) |
 | `paper_figures/` | Figures (PNG, PDF) |
 
@@ -78,7 +78,7 @@ The no-export farm area and power are not those of the biogenic-export cases. Fo
 
 ## Verified reproduction boundaries
 
-`./run_all.sh` regenerates the modelled main Monte Carlo cases and the additionality sweep and now **also redraws Figure S6** from the current sweep JSON. The separate, legacy `monte_carlo_full.csv` and `monte_carlo_summary_full.json` are preserved under `archived_outputs_not_used_in_article/` because their exact generating settings cannot be recovered. They are intentionally not claimed as reproducible and are not cited for article conclusions. Figures with third-party raster basemaps or maps requiring separately downloaded Natural Earth layers have additional provenance requirements, stated above.
+`./run_all.sh` regenerates the modelled main Monte Carlo cases and the additionality sweep and now **also redraws Figure S6** from the current sweep JSON. The separate, legacy `monte_carlo_full.csv` and `monte_carlo_summary_full.json` are retained at the top level of this repository because their exact generating settings cannot be recovered. They are intentionally not claimed as reproducible and are not cited for article conclusions. Figures with third-party raster basemaps or maps requiring separately downloaded Natural Earth layers have additional provenance requirements, stated above.
 
 At CAD 500/MWh, equal LC/EB farm areas at 12, 15 and 20 t dry/ha/yr are explained by binding geographic area caps in all selected zone-bands (25, 29 and 34 binding zone-bands respectively; executable `binding_caps_check.py` and machine-readable `outputs/binding_marine_area_500.json`). The per-zone upper bounds are `ZONES[zone].area_km2[band] * area_share[zone]` in `optimise.py`; the model operates on gross farm area rather than biological carrying capacity measurements. Any binding claim should be checked against those per-zone limits.
 
@@ -92,14 +92,6 @@ Optional `farm.dm_pacific` and `farm.dm_atlantic` parameters calculate different
 
 ## Chilean observed crop: dense ropes and optional selective trimming
 The measured 124 wet t/ha best crop at Quenac occurred in five months on approximately 1-m seed-line spacing (Camus et al., Reviews in Aquaculture 10 (2018) 543–559; DOI:10.1111/raq.12185), *not* a demonstrated repeated-crop annual output. Camus et al., Aquaculture 502 (2019) 80–86 (DOI:10.1016/j.aquaculture.2018.12.030) criticize annual assumptions of two productive crop cycles in the earlier Correa study. Their farm had ~9,900 line m/ha rather than ~2,500 m/ha for an illustrative 4-m reference grid. The supplemental scenario parameter `zone_extra_farm_cost_cad_t` adds only to `pac_shelf` and comprises annualized 1-m seeded-line capital (CAD 0.50/m, 5-year replacement, 7% financing, 3% operations; CAD 2.00/m stress) and hypothetical selective-trimming cost (CAD 15/30/50 per dry tonne). Extra cost is NOT added to base `farm.base_cad_t` or to other Pacific/Atlantic zones. `giant_kelp_trim_sensitivity.py` recreates the eight scenarios in the trimming table (`outputs/giant_kelp_trim_sensitivity.csv`) and source CSV/JSON; `figure_s9_s10.py` recreates figures S9/S10. Trim +30% and +60% net yields are hypothetical, and the failed-regrowth case is retained because Camus (2018) observed no regrowth in shallow suspended kelp despite wild-bed partial-harvest regrowth reported elsewhere. Historic national/Monte Carlo input defaults do not change.
-
-
-## Simultaneous Canadian transport-user savings and public-revenue sensitivity
-`consumer_fiscal_scenarios.py` adds no new optimizing decision or transport technology assumption. It uses the committed national solved system, `jobs_fiscal_balance.json`, `employment_fiscal.json`, and the additionality-controlled biogenic-fuel yield sweep to examine 360 transparent combinations. Fuel-service price references: 2025, 50/50 between 2025 and October 2026, October 2026, and an elevated 125% October 2026 stress. There is no forecast of a return to 2025 petroleum prices, and no prediction of sustained 2026 crisis prices. Each level evaluates 0%, 10%, 25%, 50% and 100% consumer pass-through of positive economic margin. Government taxes are adjusted for a proxy lost retail sales-tax base (51.06% light-duty user expenditure, national 12.54% sales-tax proxy) while statutory per-unit transport charges remain. The first-level consolidated fiscal baselines are the existing job/tax screen (refining retained vs refining closure); no further taxes are added on unallocated producer rent. The 0.466 bn low-price negative margin is explicitly shown as an optional public backstop.
-
-Alberta petroleum continuity is an **assumption** not a promise: the 0%, 50%, or 100% of 0.903 Mb/d redirected crude reaching foreign buyers and the petroleum-fiscal receipt realization factors (75%, 100%, 125%) show important downside fiscal risks. Gross crude sales are not tax receipts. Strategic reserve sensitivity uses an unvalidated 127.208 TWh/year controlled biofuel surplus in the 12-t-ha learning-target case at hypothetical CAD 400/MWh; reserve fractions 0/10/25/50% include CAD 20/MWh/year carrying costs but do not include fuel-inventory plant capex, refill dynamics or firm buyers. No double-counting of exports/reserves and fiscal receipts.
-
-Recreate new screen: `python3 consumer_fiscal_scenarios.py` then `python3 figure_s11_fiscal.py`. Both also run in `run_all.sh`. Outputs: `outputs/consumer_fiscal_scenarios.csv`, `.json`, `outputs/renewable_fuel_reserve_screen.csv`, `paper_figures/FigS11_consumer_fiscal_scenarios.png/.pdf`. The full pipeline still regenerates the original deterministic/Monte Carlo/biomass calculations.
 
 
 ## Simultaneous Canadian transport-user savings and public-revenue sensitivity

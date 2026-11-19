@@ -1,0 +1,45 @@
+figure,panel,panel_title,kind,series,point_index,x,y,baseline_x,baseline_y,width,height,x_tick_label,x_axis,y_axis
+Figure_7_marine_coproduction,a,,bar,_container0,0,0.0,68.92680121527778,-0.3,0.0,0.6,68.92680121527778,"Conventional
+harvester
+(90.9 MJ/cycle)",,"Harvest energy, GWh yr⁻¹"
+Figure_7_marine_coproduction,a,,bar,_container0,1,1.0,25.705374710648147,0.7,0.0,0.6,25.705374710648147,"Grid
+Harvester
+(33.9 MJ/cycle)",,"Harvest energy, GWh yr⁻¹"
+Figure_7_marine_coproduction,b,,bar,BC: 100.6 equivalent sites,0,-0.18,1.20726,-0.36,0.0,0.36,1.20726,Manual,,"Shellfish margin, CAD M yr⁻¹"
+Figure_7_marine_coproduction,b,,bar,BC: 100.6 equivalent sites,1,0.8200000000000001,-2.8218163243500003,0.6400000000000001,0.0,0.36,-2.8218163243500003,ROV harvest,,"Shellfish margin, CAD M yr⁻¹"
+Figure_7_marine_coproduction,b,,bar,BC: 100.6 equivalent sites,2,1.82,3.21448367565,1.6400000000000001,0.0,0.36,3.21448367565,ROV + shared lease,,"Shellfish margin, CAD M yr⁻¹"
+Figure_7_marine_coproduction,b,,bar,BC: 100.6 equivalent sites,3,2.82,7.24356,2.6399999999999997,0.0,0.36,7.24356,Manual + shared lease,,"Shellfish margin, CAD M yr⁻¹"
+Figure_7_marine_coproduction,b,,bar,Atlantic: 136.6 equivalent sites,0,0.18,1.6394112000000003,-2.7755575615628914e-17,0.0,0.36000000000000004,1.6394112000000003,Manual,,"Shellfish margin, CAD M yr⁻¹"
+Figure_7_marine_coproduction,b,,bar,Atlantic: 136.6 equivalent sites,1,1.18,-3.8319146550720005,0.9999999999999999,0.0,0.36000000000000004,-3.8319146550720005,ROV harvest,,"Shellfish margin, CAD M yr⁻¹"
+Figure_7_marine_coproduction,b,,bar,Atlantic: 136.6 equivalent sites,2,2.18,4.365141344928,2.0,0.0,0.36000000000000004,4.365141344928,ROV + shared lease,,"Shellfish margin, CAD M yr⁻¹"
+Figure_7_marine_coproduction,b,,bar,Atlantic: 136.6 equivalent sites,3,3.18,9.836467200000001,3.0,0.0,0.36000000000000004,9.836467200000001,Manual + shared lease,,"Shellfish margin, CAD M yr⁻¹"
+Figure_7_marine_coproduction,b,,line,_child9,0,0.0,0.0,,,,,Manual,,"Shellfish margin, CAD M yr⁻¹"
+Figure_7_marine_coproduction,b,,line,_child9,1,1.0,0.0,,,,,ROV harvest,,"Shellfish margin, CAD M yr⁻¹"
+Figure_7_marine_coproduction,c,,bar,CAD 6/kg,0,-0.26,19.363428512232076,-0.39,0.0,0.26,19.363428512232076,"Atlantic
+pens",,"Net, CAD M yr⁻¹ per 50 kt block"
+Figure_7_marine_coproduction,c,,bar,CAD 6/kg,1,0.74,-30.636571487767924,0.61,0.0,0.26,-30.636571487767924,"BC closed
++CAD 1/kg",,"Net, CAD M yr⁻¹ per 50 kt block"
+Figure_7_marine_coproduction,c,,bar,CAD 6/kg,2,1.7399999999999998,-80.63657148776792,1.6099999999999999,0.0,0.26,-80.63657148776792,"BC closed
++CAD 2/kg",,"Net, CAD M yr⁻¹ per 50 kt block"
+Figure_7_marine_coproduction,c,,bar,CAD 6/kg,3,2.74,-130.63657148776792,2.6100000000000003,0.0,0.26,-130.63657148776792,"BC closed
++CAD 3/kg",,"Net, CAD M yr⁻¹ per 50 kt block"
+Figure_7_marine_coproduction,c,,bar,CAD 8/kg,0,0.0,119.36342851223208,-0.13,0.0,0.26,119.36342851223208,"Atlantic
+pens",,"Net, CAD M yr⁻¹ per 50 kt block"
+Figure_7_marine_coproduction,c,,bar,CAD 8/kg,1,1.0,69.36342851223208,0.87,0.0,0.26,69.36342851223208,"BC closed
++CAD 1/kg",,"Net, CAD M yr⁻¹ per 50 kt block"
+Figure_7_marine_coproduction,c,,bar,CAD 8/kg,2,2.0,19.363428512232076,1.87,0.0,0.26,19.363428512232076,"BC closed
++CAD 2/kg",,"Net, CAD M yr⁻¹ per 50 kt block"
+Figure_7_marine_coproduction,c,,bar,CAD 8/kg,3,3.0,-30.636571487767924,2.87,0.0,0.26,-30.636571487767924,"BC closed
++CAD 3/kg",,"Net, CAD M yr⁻¹ per 50 kt block"
+Figure_7_marine_coproduction,c,,bar,CAD 10/kg,0,0.26,219.36342851223208,0.13,0.0,0.26,219.36342851223208,"Atlantic
+pens",,"Net, CAD M yr⁻¹ per 50 kt block"
+Figure_7_marine_coproduction,c,,bar,CAD 10/kg,1,1.2599999999999998,169.36342851223208,1.13,0.0,0.26,169.36342851223208,"BC closed
++CAD 1/kg",,"Net, CAD M yr⁻¹ per 50 kt block"
+Figure_7_marine_coproduction,c,,bar,CAD 10/kg,2,2.26,119.36342851223208,2.13,0.0,0.26,119.36342851223208,"BC closed
++CAD 2/kg",,"Net, CAD M yr⁻¹ per 50 kt block"
+Figure_7_marine_coproduction,c,,bar,CAD 10/kg,3,3.26,69.36342851223208,3.13,0.0,0.26,69.36342851223208,"BC closed
++CAD 3/kg",,"Net, CAD M yr⁻¹ per 50 kt block"
+Figure_7_marine_coproduction,c,,line,_child13,0,0.0,0.0,,,,,"Atlantic
+pens",,"Net, CAD M yr⁻¹ per 50 kt block"
+Figure_7_marine_coproduction,c,,line,_child13,1,1.0,0.0,,,,,"BC closed
++CAD 1/kg",,"Net, CAD M yr⁻¹ per 50 kt block"
