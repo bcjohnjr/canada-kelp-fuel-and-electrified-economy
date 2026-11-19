@@ -1,4 +1,4 @@
-"""Main Figures 1-7 of the integrated article (Nature Energy format) from the model outputs."""
+"""Main Figures 1-7 of the integrated article (Energy Conversion and Management) from the model outputs."""
 import csv
 import json
 from collections import defaultdict
@@ -31,7 +31,50 @@ for r in csv.DictReader(open(OUT / "smr_site_sensitivity.csv")):
 ROWS = {r["case"]: r for r in SC["rows"]}
 
 
+def _export_plotted_data(fig, name):
+    """Emit the actual coordinates and bar geometry from the rendered matplotlib axes.
+
+    These files are the current figures' plotted chart primitives, not a claim that
+    annotations, basemap geography or derived panels are independently measured data.
+    """
+    dst = HERE / "outputs" / "current_figure_source_data"
+    dst.mkdir(exist_ok=True)
+    import math
+    with (dst / f"{name}_plotted_values.csv").open("w", newline="", encoding="utf-8") as handle:
+        w = csv.writer(handle)
+        w.writerow(["figure", "panel", "panel_title", "kind", "series", "point_index", "x", "y", "baseline_x", "baseline_y", "width", "height", "x_tick_label", "x_axis", "y_axis"])
+        for ai, ax in enumerate(fig.axes):
+            panel=chr(ord("a") + ai)
+            xlabels=[t.get_text() for t in ax.get_xticklabels()]
+            xticks=list(ax.get_xticks())
+            def ticklabel(x):
+                if not xticks:return ""
+                j=min(range(len(xticks)),key=lambda i:abs(xticks[i]-x))
+                return xlabels[j] if j<len(xlabels) and abs(xticks[j]-x)<0.52 else ""
+            for j,cont in enumerate(ax.containers):
+                for k,rect in enumerate(getattr(cont,"patches",[])):
+                    if not hasattr(rect,"get_x"):continue
+                    x=float(rect.get_x());y=float(rect.get_y());ww=float(rect.get_width());hh=float(rect.get_height())
+                    w.writerow([name,panel,ax.get_title(),"bar",cont.get_label(),k,x+ww/2,y+hh,x,y,ww,hh,ticklabel(x+ww/2),ax.get_xlabel(),ax.get_ylabel()])
+            for j,ln in enumerate(ax.lines):
+                xx=ln.get_xdata(orig=False);yy=ln.get_ydata(orig=False)
+                for k,(x,y) in enumerate(zip(xx,yy)):
+                    try: xv=float(x);yv=float(y)
+                    except (TypeError,ValueError):continue
+                    if math.isfinite(xv) and math.isfinite(yv):
+                        w.writerow([name,panel,ax.get_title(),"line",ln.get_label(),k,xv,yv,"","","","",ticklabel(xv),ax.get_xlabel(),ax.get_ylabel()])
+            for j,coll in enumerate(ax.collections):
+                if not hasattr(coll,"get_offsets"):continue
+                offsets=coll.get_offsets()
+                for k,(x,y) in enumerate(offsets):
+                    try:xv=float(x);yv=float(y)
+                    except (TypeError,ValueError):continue
+                    if math.isfinite(xv) and math.isfinite(yv):
+                        w.writerow([name,panel,ax.get_title(),"point",f"collection_{j}",k,xv,yv,"","","","",ticklabel(xv),ax.get_xlabel(),ax.get_ylabel()])
+
+
 def save(fig, name):
+    _export_plotted_data(fig, name)
     fig.savefig(FIG / f"{name}.png", dpi=300, bbox_inches="tight"); fig.savefig(FIG / f"{name}.pdf", bbox_inches="tight"); plt.close(fig)
 
 
@@ -66,13 +109,13 @@ def fig1():
                            ("atl", kp["atl"], "Atlantic kelp\n%s km²\nSMR steam eligible" % f"{kp['atl']:,.0f}")):
         la, lo = KELP_XY[reg]; x, y = m(lo, la)
         ax.scatter(x, y, s=area / 18, color=C[2], alpha=0.55, edgecolor=C[2], lw=1.2, zorder=4)
-        ax.text(x + (-9.5e5 if reg == "pac" else 2.4e5), y + (-1.0e5 if reg == "pac" else -4.2e5), lab, fontsize=6.6, color=INK)
+        ax.text(x + (-11.0e5 if reg == "pac" else -1.4e5), y + (1.6e5 if reg == "pac" else -7.0e5), lab, fontsize=6.5, color=INK, zorder=12, bbox=dict(facecolor="white", edgecolor="none", alpha=0.88, pad=1.5))
     la, lo = KELP_XY["hb"]; x, y = m(lo, la)
     ax.scatter(x, y, s=2000 / 18, facecolor="none", edgecolor=C[2], lw=1.2, ls="--", zorder=4)
-    ax.text(x + 1.6e5, y - 0.6e5, "Hudson Bay test\n2,000 km² forced:\n+CAD 0.71 bn yr⁻¹", fontsize=6.4)
+    ax.text(x + 4.8e5, y - 2.3e5, "Hudson Bay test\n2,000 km² forced:\n+CAD 0.71 bn yr⁻¹", fontsize=6.3, zorder=12, bbox=dict(facecolor="white",edgecolor="none",alpha=0.85,pad=1))
     x, y = m(-97.0, 52.3)
     ax.scatter(x, y, s=40, marker="D", color=C[6], edgecolor="w", lw=0.6, zorder=6)
-    ax.text(x + 0.9e5, y + 0.2e5, "Lake Winnipeg\nGrid Harvesters", fontsize=6.4)
+    ax.text(x + 0.9e5, y + 0.2e5, "Lake Winnipeg\nGrid Harvesters", fontsize=6.3, zorder=12, bbox=dict(facecolor="white",edgecolor="none",alpha=0.83,pad=1))
     off = {"ON_CHATHAM": (1.0e5, -2.6e5), "SK_BELLE_PLAINE": (-2.0e5, -3.3e5), "AB_HEARTLAND": (1.0e5, 0.6e5),
            "NB_SAINT_JOHN": (-9.5e5, -2.4e5), "NS_POINT_TUPPER": (-3.5e5, 2.6e5), "BC_KAMLOOPS": (-2.5e5, -3.2e5), "MB_CHURCHILL": (-12.0e5, 0.9e5)}
     for sid, (lab, la, lo) in SITES.items():
@@ -81,7 +124,7 @@ def fig1():
         test = sid in ("BC_KAMLOOPS", "MB_CHURCHILL")
         col = C[7] if test else (C[5] if d >= 0 else C[3] if c >= 0 else C[1])
         ax.scatter(x, y, s=46, marker="s" if test else "o", color=col, edgecolor="k", lw=0.5, zorder=7)
-        ax.text(x + off[sid][0], y + off[sid][1], f"{lab}\nNPV {c:+.1f} / {d:+.1f}", fontsize=6.2)
+        ax.text(x + off[sid][0], y + off[sid][1], f"{lab}\nNPV {c:+.1f} / {d:+.1f}", fontsize=6.0, zorder=12, bbox=dict(facecolor="white", edgecolor="none", alpha=0.90, pad=1.3))
     h = [Line2D([], [], color=C[0], lw=1.8, label="Trans-Canada Highway (catenary, 7,821 km)"),
          *([Line2D([], [], marker="o", ls="", color=C[5], mec="k", label="SMR pair, NPV ≥ 0 even if grid fossil-free by 2045")]
            if any(SENS["grid_fossil_free_2045"][k] >= 0 for k in SITES if k not in ("BC_KAMLOOPS", "MB_CHURCHILL")) else []),
@@ -216,7 +259,7 @@ def fig4():
         v = integ[k]; sv = v["saving_best_bn"] * 1000
         ax.scatter([cap], [sv], marker="s", s=34, facecolor="white", edgecolor=col, lw=1.4, zorder=5)
         off = {"capex_3p5_itc": (-36, 4), "itc_extended": (6, 5), "current_law": (6, -11), "capex_3p5": (6, -11)}[k]
-        ax.annotate(f"{v['best']['atl']}A+{v['best']['inl']}I", (cap, sv), xytext=off, textcoords="offset points", fontsize=5.6, color=col)
+        ax.annotate(f"{v['best']['atl']}A+{v['best']['inl']}I", (cap, sv), xytext=off, textcoords="offset points", fontsize=5.6, color=col, arrowprops=dict(arrowstyle="-", lw=0.5, color=col), bbox=dict(facecolor="white", edgecolor="none", alpha=0.85, pad=1))
     ax.scatter([], [], marker="s", facecolor="white", edgecolor=INK2, label="Best whole-module fleet incl. CAD 1.6 bn per site (A Atlantic, I inland)")
     ax.axvline(4.4, color=GREY, lw=0.8, ls=":"); ax.text(4.47, 0.55, "Central 4.4", fontsize=6, color=INK2, transform=ax.get_xaxis_transform())
     ax.set_yscale("symlog", linthresh=50)
@@ -317,7 +360,7 @@ def fig6():
             ("margin_manual_shared_lease_cad_m", "Manual + shared lease")]
     xx = np.arange(len(cats)); w = 0.36
     for i, (reg, lab, col) in enumerate((("pac", "BC", C[0]), ("atl", "Atlantic", C[2]))):
-        ax.bar(xx + (i - 0.5) * w, [sh[reg][c] for c, _ in cats], width=w, color=col, label=f"{lab}: {sh[reg]['operable_sites']:.0f} sites")
+        ax.bar(xx + (i - 0.5) * w, [sh[reg][c] for c, _ in cats], width=w, color=col, label=f"{lab}: {sh[reg]['operable_sites']:.1f} equivalent sites")
     ax.axhline(0, color="#666", lw=0.6)
     ax.set_xticks(xx, [c[1] for c in cats], fontsize=5.6, rotation=20, ha="right")
     ax.set_ylabel("Shellfish margin, CAD M yr⁻¹")
