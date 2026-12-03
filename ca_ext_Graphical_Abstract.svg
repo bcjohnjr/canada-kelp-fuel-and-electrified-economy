@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-03T10:58:12.932196</dc:date>
+    <dc:date>2026-12-03T11:35:59.626359</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ Q 15.059995 61.737512 15.059995 63.515909
 L 15.059995 235.42763 
 Q 15.059995 237.206028 17.024994 237.206028 
 z
-" clip-path="url(#pd3910e3a9c)" style="fill: #e3edf2; stroke: #526777; stroke-linejoin: miter"/>
+" clip-path="url(#pf4878a0ece)" style="fill: #e3edf2; stroke: #526777; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 295.399824 237.206028 
@@ -53,7 +53,7 @@ Q 293.434825 61.737512 293.434825 63.515909
 L 293.434825 235.42763 
 Q 293.434825 237.206028 295.399824 237.206028 
 z
-" clip-path="url(#pd3910e3a9c)" style="fill: #e4eee6; stroke: #526777; stroke-linejoin: miter"/>
+" clip-path="url(#pf4878a0ece)" style="fill: #e4eee6; stroke: #526777; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 573.774654 237.206028 
@@ -66,7 +66,7 @@ Q 571.809655 61.737512 571.809655 63.515909
 L 571.809655 235.42763 
 Q 571.809655 237.206028 573.774654 237.206028 
 z
-" clip-path="url(#pd3910e3a9c)" style="fill: #f1e8dc; stroke: #526777; stroke-linejoin: miter"/>
+" clip-path="url(#pf4878a0ece)" style="fill: #f1e8dc; stroke: #526777; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="121.82493" y="99.431106" transform="rotate(-0 121.82493 99.431106)">National reference</text>
@@ -91,7 +91,7 @@ z
     <text style="font-size: 9.4px; font-family: 'DejaVu Sans'" transform="translate(633.984074 145.454198)">CAD 87.23 bn/year</text>
     <text style="font-size: 9.4px; font-family: 'DejaVu Sans'" transform="translate(610.520793 157.765775)">with winter reserve premium</text>
     <text style="font-size: 9.4px; font-family: 'DejaVu Sans'" transform="translate(605.346387 170.077351)">2025 petroleum: CAD 84.21 bn</text>
-    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'" transform="translate(599.653512 182.388928)">2026 peak stress: CAD 148.38 bn</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'" transform="translate(611.603262 182.388928)">3.6% above 2025 petroleum</text>
    </g>
    <g id="patch_5">
     <path d="M 235.171763 149.47177 
@@ -112,12 +112,12 @@ L 562.823825 151.47177
 " style="fill: none; stroke: #526777; stroke-width: 1.5; stroke-linecap: round"/>
    </g>
    <g id="text_7">
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="400.19976" y="270.995573" transform="rotate(-0 400.19976 270.995573)">Annual national reference held fixed  |  64 joint stress draws  |  no revised national lifecycle or dispatch claim</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="400.19976" y="270.995573" transform="rotate(-0 400.19976 270.995573)">National annual-balance Monte Carlo: median CAD 101.3 bn; 20/1,000 below 2025 petroleum  |  Extension: 64 conditional draws</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="pd3910e3a9c">
+  <clipPath id="pf4878a0ece">
    <rect x="7.2" y="7.2" width="785.99952" height="296.39952"/>
   </clipPath>
  </defs>
