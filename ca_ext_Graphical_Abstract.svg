@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="800.39952pt" height="310.79952pt" viewBox="0 0 800.39952 310.79952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T10:58:12.932196</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 310.79952 
+L 800.39952 310.79952 
+L 800.39952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 17.024994 237.206028 
+L 226.624866 237.206028 
+Q 228.589865 237.206028 228.589865 235.42763 
+L 228.589865 63.515909 
+Q 228.589865 61.737512 226.624866 61.737512 
+L 17.024994 61.737512 
+Q 15.059995 61.737512 15.059995 63.515909 
+L 15.059995 235.42763 
+Q 15.059995 237.206028 17.024994 237.206028 
+z
+" clip-path="url(#pd3910e3a9c)" style="fill: #e3edf2; stroke: #526777; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 295.399824 237.206028 
+L 504.999696 237.206028 
+Q 506.964695 237.206028 506.964695 235.42763 
+L 506.964695 63.515909 
+Q 506.964695 61.737512 504.999696 61.737512 
+L 295.399824 61.737512 
+Q 293.434825 61.737512 293.434825 63.515909 
+L 293.434825 235.42763 
+Q 293.434825 237.206028 295.399824 237.206028 
+z
+" clip-path="url(#pd3910e3a9c)" style="fill: #e4eee6; stroke: #526777; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 573.774654 237.206028 
+L 783.374526 237.206028 
+Q 785.339525 237.206028 785.339525 235.42763 
+L 785.339525 63.515909 
+Q 785.339525 61.737512 783.374526 61.737512 
+L 573.774654 61.737512 
+Q 571.809655 61.737512 571.809655 63.515909 
+L 571.809655 235.42763 
+Q 571.809655 237.206028 573.774654 237.206028 
+z
+" clip-path="url(#pd3910e3a9c)" style="fill: #f1e8dc; stroke: #526777; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="121.82493" y="99.431106" transform="rotate(-0 121.82493 99.431106)">National reference</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'" transform="translate(66.54118 151.609986)">814 TWh fossil demand</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'" transform="translate(49.124008 163.921563)">Direct electricity + renewables</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'" transform="translate(55.299367 176.233139)">Wind, solar, biofuels, e-fuels</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="400.19976" y="99.431106" transform="rotate(-0 400.19976 99.431106)">Incremental screen</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'" transform="translate(354.46876 151.609986)">Residue HTL + kelp</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'" transform="translate(341.211088 163.921563)">HTGR / hydrogen options</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'" transform="translate(336.449401 176.233139)">Shared 51.53 TWh fuel cap</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="678.57459" y="99.431106" transform="rotate(-0 678.57459 99.431106)">Conditional cost</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'" transform="translate(633.984074 145.454198)">CAD 87.23 bn/year</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'" transform="translate(610.520793 157.765775)">with winter reserve premium</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'" transform="translate(605.346387 170.077351)">2025 petroleum: CAD 84.21 bn</text>
+    <text style="font-size: 9.4px; font-family: 'DejaVu Sans'" transform="translate(599.653512 182.388928)">2026 peak stress: CAD 148.38 bn</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 235.171763 149.47177 
+Q 262.648905 149.47177 288.448995 149.47177 
+" style="fill: none; stroke: #526777; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 284.448995 147.47177 
+L 288.448995 149.47177 
+L 284.448995 151.47177 
+" style="fill: none; stroke: #526777; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 513.546593 149.47177 
+Q 541.023735 149.47177 566.823825 149.47177 
+" style="fill: none; stroke: #526777; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 562.823825 147.47177 
+L 566.823825 149.47177 
+L 562.823825 151.47177 
+" style="fill: none; stroke: #526777; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="400.19976" y="270.995573" transform="rotate(-0 400.19976 270.995573)">Annual national reference held fixed  |  64 joint stress draws  |  no revised national lifecycle or dispatch claim</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd3910e3a9c">
+   <rect x="7.2" y="7.2" width="785.99952" height="296.39952"/>
+  </clipPath>
+ </defs>
+</svg>

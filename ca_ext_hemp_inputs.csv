@@ -1,0 +1,10 @@
+region,province,licensed_ha_2024,scenario_max_ha,lat,lon
+Prairies,Alberta,9046.27,100000,52.3,-113.4
+Prairies,Saskatchewan,2316.67,150000,51.2,-106.0
+Prairies,Manitoba,2835.17,75000,49.9,-98.0
+East,Ontario,144.09,25000,43.5,-81.0
+East,Quebec,960.17,25000,46.1,-72.5
+Other,British Columbia,106.20,10000,55.8,-120.2
+Other,New Brunswick,3.23,2000,46.1,-67.5
+Other,Nova Scotia,144.88,2000,45.1,-64.5
+Other,Prince Edward Island,31.57,1000,46.4,-63.3

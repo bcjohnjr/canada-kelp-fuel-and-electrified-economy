@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="584.39952pt" height="353.99952pt" viewBox="0 0 584.39952 353.99952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T10:58:05.449827</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 353.99952 
+L 584.39952 353.99952 
+L 584.39952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 7.2 346.79952 
+L 577.19952 346.79952 
+L 577.19952 131.719824 
+L 7.2 131.719824 
+z
+" clip-path="url(#p69eed18540)" style="fill: #dceff0"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 223.799818 151.529796 
+L 360.599702 151.529796 
+Q 363.4497 151.529796 363.4497 148.6998 
+L 363.4497 123.229836 
+Q 363.4497 120.39984 360.599702 120.39984 
+L 223.799818 120.39984 
+Q 220.94982 120.39984 220.94982 123.229836 
+L 220.94982 148.6998 
+Q 220.94982 151.529796 223.799818 151.529796 
+z
+" clip-path="url(#p69eed18540)" style="fill: #c8ad75; stroke: #785b3c; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 240.899803 120.39984 
+L 343.499717 120.39984 
+L 343.499717 100.589868 
+L 240.899803 100.589868 
+z
+" clip-path="url(#p69eed18540)" style="fill: #285b80; stroke: #213d51; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 246.599798 260.767642 
+L 337.799722 260.767642 
+Q 342.359718 260.767642 342.359718 256.239648 
+L 342.359718 222.279696 
+Q 342.359718 217.751702 337.799722 217.751702 
+L 246.599798 217.751702 
+Q 242.039802 217.751702 242.039802 222.279696 
+L 242.039802 256.239648 
+Q 242.039802 260.767642 246.599798 260.767642 
+z
+" clip-path="url(#p69eed18540)" style="fill: #ecb84f; stroke: #6b5328; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 292.19976 249.164658 
+C 294.845159 249.164658 297.382565 248.121006 299.253144 246.263555 
+C 301.123724 244.406103 302.174752 241.886505 302.174752 239.259672 
+C 302.174752 236.632839 301.123724 234.113241 299.253144 232.255789 
+C 297.382565 230.398338 294.845159 229.354686 292.19976 229.354686 
+C 289.554361 229.354686 287.016955 230.398338 285.146376 232.255789 
+C 283.275796 234.113241 282.224768 236.632839 282.224768 239.259672 
+C 282.224768 241.886505 283.275796 244.406103 285.146376 246.263555 
+C 287.016955 248.121006 289.554361 249.164658 292.19976 249.164658 
+z
+" clip-path="url(#p69eed18540)" style="fill: #334e5c"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 235.199808 247.74966 
+L 245.459799 247.74966 
+L 245.459799 230.769684 
+L 235.199808 230.769684 
+z
+" clip-path="url(#p69eed18540)" style="fill: #456874; stroke: #456874; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 338.939721 247.74966 
+L 349.199712 247.74966 
+L 349.199712 230.769684 
+L 338.939721 230.769684 
+z
+" clip-path="url(#p69eed18540)" style="fill: #456874; stroke: #456874; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 7.2 131.719824 
+L 577.19952 131.719824 
+" clip-path="url(#p69eed18540)" style="fill: none; stroke: #4b9ba8; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 292.19976 148.6998 
+L 292.19976 210.959712 
+" clip-path="url(#p69eed18540)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #777777; stroke-width: 1.5"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 69.899947 324.159552 
+L 80.159939 278.879616 
+L 64.199952 227.939688 
+L 78.44994 165.679776 
+" clip-path="url(#p69eed18540)" style="fill: none; stroke: #398c58; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 126.899899 324.159552 
+L 137.159891 278.879616 
+L 121.199904 227.939688 
+L 135.449892 165.679776 
+" clip-path="url(#p69eed18540)" style="fill: none; stroke: #398c58; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 451.799626 324.159552 
+L 462.059617 278.879616 
+L 446.09963 227.939688 
+L 460.349618 165.679776 
+" clip-path="url(#p69eed18540)" style="fill: none; stroke: #398c58; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 508.799578 324.159552 
+L 519.059569 278.879616 
+L 503.099582 227.939688 
+L 517.34957 165.679776 
+" clip-path="url(#p69eed18540)" style="fill: none; stroke: #398c58; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="292.19976" y="87.571886" transform="rotate(-0 292.19976 87.571886)">Floating solar charging dock</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="292.19976" y="293.029596" transform="rotate(-0 292.19976 293.029596)">Underwater utility drone</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 113.854748 75.098765 
+Q 178.174958 154.985088 241.794009 234.000564 
+" style="fill: none; stroke: #526b72; stroke-linecap: round"/>
+    <path d="M 240.843282 229.630653 
+L 241.794009 234.000564 
+L 237.727644 232.139199 
+" style="fill: none; stroke: #526b72; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="38.549974" y="69.459912" transform="rotate(-0 38.549974 69.459912)">Inspect lines and crop gaps</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 406.80588 61.109041 
+Q 355.144706 147.909288 304.055343 233.748789 
+" style="fill: none; stroke: #526b72; stroke-linecap: round"/>
+    <path d="M 307.819749 231.334404 
+L 304.055343 233.748789 
+L 304.382479 229.288634 
+" style="fill: none; stroke: #526b72; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="411.899659" y="55.309932" transform="rotate(-0 411.899659 55.309932)">Camera / navigation payload</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 454.784348 110.844071 
+Q 405.809843 123.85483 357.915891 136.578525 
+" style="fill: none; stroke: #526b72; stroke-linecap: round"/>
+    <path d="M 362.295309 137.484446 
+L 357.915891 136.578525 
+L 361.268278 133.618542 
+" style="fill: none; stroke: #526b72; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="554.399539" y="106.24986" transform="rotate(-0 554.399539 106.24986)">Dock, recharge, report faults</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #405460" x="24.299986" y="338.309532" transform="rotate(-0 24.299986 338.309532)">Concept schematic — not a validated engineering design; shore/raft maintenance and weather downtime not shown.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p69eed18540">
+   <rect x="7.2" y="7.2" width="569.99952" height="339.59952"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,6 @@
+region,lat,lon,area_cap_km2,least_cost_km2,electric_or_biofuel_km2,cheapest_cad_dry_t
+Pacific BC,52.3,-131,46153.45,7046.45,27481.6805643,369.5454
+Atlantic shelf Fundy south NL,44.2,-62,63664.75,18169.4,27051.2,499.5079
+Gulf of St Lawrence,48.8,-63,7053.65,0,0,720.4441
+Labrador NE Newfoundland,54.2,-55.5,33796.5,0,0,1025.9123
+Hudson Bay,58.2,-91.5,17506.3,0,0,2200.1800
